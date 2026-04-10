@@ -1,11 +1,3 @@
-*(sample).*
-*sample.avchd
-*sample.avi
-*sample.mkv
-*sample.mov
-*sample.mp4
-*sample.webm
-*sample.wmv
 *.000
 *.001
 *.002
@@ -19,21 +11,6 @@
 *.89k
 *.89z
 *.8ck
-*.a00
-*.a01
-*.a02
-*.a7r
-*.ac
-*.acc
-*.ace
-*.acr
-*.actc
-*.action
-*.actm
-*.ade
-*.adp
-*.afmacro
-*.afmacros
 *.ahk
 *.ai
 *.aif
@@ -226,7 +203,6 @@
 *.fky
 *.flac
 *.flatpak
-*.flv
 *.fp8
 *.fpi
 *.frs
@@ -237,7 +213,6 @@
 *.gat
 *.gca
 *.gif
-*.gifv
 *.gm9
 *.gmz
 *.gpe
@@ -276,7 +251,6 @@
 *.ice
 *.icns
 *.ico
-*.idx
 *.iim
 *.img
 *.index
@@ -352,7 +326,6 @@
 *.lzo
 *.lzr
 *.lzx
-*.m3u
 *.m4a
 *.mac
 *.macho
@@ -393,7 +366,6 @@
 *.mpa
 *.mpk
 *.mpkg
-*.mpls
 *.mrc
 *.mrp
 *.ms
@@ -651,9 +623,7 @@
 *.stkdoodlz
 *.stproj
 *.sts
-*.sub
 *.svg
-*.swf
 *.sy_
 *.sys
 *.tar
@@ -721,8 +691,6 @@
 *.vbs
 *.vbscript
 *.vbscript 
-*.vcd
-*.vdo
 *.vem
 *.vexe
 *.vfs
@@ -735,7 +703,6 @@
 *.vmcz
 *.vmdk
 *.vms
-*.vob
 *.vocab
 *.voca
 *.vpk
@@ -753,7 +720,6 @@
 *.wbk
 *.wcm
 *.wdz
-*.webm
 *.whl
 *.wick
 *.widget
